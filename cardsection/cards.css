@@ -1,0 +1,110 @@
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); /* Adjusts number of columns based on screen width */
+    gap: 20px;
+    padding: 20px;
+    justify-items: center;
+    max-height: 600px; /* Set the max height to make it scrollable */
+    overflow-y: auto; /* Enables vertical scrolling */
+    margin: 0 auto;
+    width: 1000px;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    width: 100%;
+    position: relative;
+}
+
+.card-image {
+    height: 200px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.card-details {
+    padding: 20px;
+    text-align: center;
+}
+
+.profile-pic {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto;
+    overflow: hidden;
+    margin-top: -40px;
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+h3 {
+    font-size: 22px;
+    color: #333;
+    margin-top: 10px;
+}
+
+p {
+    font-size: 14px;
+    color: #777;
+    margin: 5px 0;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.stats span {
+    color: #555;
+}
+
+.social-links {
+    margin-top: 15px;
+}
+
+.social-links a {
+    text-decoration: none;
+    color: #0077b5;
+    font-size: 14px;
+    margin: 0 5px;
+}
+
+.social-links a:hover {
+    color: #004d6a;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .card-container {
+        grid-template-columns: repeat(4, 1fr); /* 4 cards per row on medium screens */
+    }
+}
+
+@media (max-width: 900px) {
+    .card-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 cards per row on smaller screens */
+    }
+}
+
+@media (max-width: 600px) {
+    .card-container {
+        grid-template-columns: 1fr; /* 1 card per row on mobile screens */
+    }
+}

@@ -1,0 +1,13 @@
+:root {
+    --sidebar-collapsed-width: 80px;
+    --sidebar-expanded-width: 260px;
+    --header-height: 80px;
+    --background-color: #f9fafb;
+    --sidebar-bg: #ffffff;
+    --border-color: #f3f4f6;
+    --text-primary: #1e293b;
+    --text-secondary: #64748b;
+    --accent-color: #10b981;
+    --accent-light: #f0fdfa;
+    --notification-red: #ef4444;
+}

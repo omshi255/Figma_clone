@@ -1,0 +1,199 @@
+
+      :root {
+        --background-color: #f9fafb;
+        --card-bg: #ffffff;
+        --border-color: #f1f3f5;
+        --text-primary: #212b36;
+        --text-secondary: #637381;
+        --accent-color: #00a76f;
+        --shadow-color-1: rgba(145, 158, 171, 0.2);
+        --shadow-color-2: rgba(145, 158, 171, 0.12);
+      }
+
+      .profile-body-container {
+        display: flex;
+        gap: 24px;
+        max-width: 1200px;
+        margin: auto;
+        margin: 20px;
+   
+      }
+
+      .left-column {
+        flex: 1;
+        min-width: 300px;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      .right-column {
+        flex: 2.5;
+        display: flex;
+        flex-direction: column;
+        gap: 24px;
+      }
+
+      /* Generic Card Style */
+      .card {
+        background-color: var(--card-bg);
+        border-radius: 16px;
+        padding: 24px;
+        box-shadow: 0 0 2px var(--shadow-color-1),
+          0 12px 24px -4px var(--shadow-color-2);
+      }
+
+      
+      .follower-card {
+        display: flex;
+        text-align: center;
+      }
+
+      .follower-stat {
+        flex: 1;
+        padding: 8px;
+      }
+
+      .follower-stat:first-child {
+        border-right: 1px solid var(--border-color);
+      }
+
+      .follower-stat .count {
+        font-size: 1.25rem;
+        font-weight: 700;
+      }
+
+      .follower-stat .label {
+        font-size: 0.875rem;
+        color: var(--text-secondary);
+      }
+
+      /* About Card */
+      .about-card .title {
+        font-weight: 700;
+        font-size: 1.1rem;
+        margin-bottom: 16px;
+      }
+
+      .about-card .bio {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        color: var(--text-primary);
+        margin-bottom: 24px;
+      }
+
+      .about-card .details-list {
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .about-card .details-list li {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 0.9rem;
+      }
+
+      .about-card .details-list i {
+        font-size: 1.1rem;
+        width: 20px;
+        text-align: center;
+        color: var(--text-secondary);
+      }
+
+     
+      .create-post-card textarea {
+        width: 100%;
+        border: none;
+        outline: none;
+        resize: none;
+        font-size: 1rem;
+        font-family: "Public Sans", sans-serif;
+        min-height: 60px;
+        margin-bottom: 16px;
+      }
+      .create-post-card textarea::placeholder {
+        color: var(--text-secondary);
+      }
+
+      .post-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .action-buttons {
+        display: flex;
+        gap: 16px;
+      }
+
+      .action-buttons button {
+        background: none;
+        border: none;
+        cursor: pointer;
+        font-size: 0.9rem;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        color: var(--text-secondary);
+      }
+
+      .action-buttons button i {
+        font-size: 1.2rem;
+      }
+
+      .action-buttons .image-video-btn i {
+        color: #1877f2; /* Facebook Blue */
+      }
+
+      .action-buttons .streaming-btn i {
+        color: #ff4f4f; /* Red */
+      }
+
+      .post-btn {
+        background-color: var(--text-primary);
+        color: white;
+        border: none;
+        padding: 8px 20px;
+        border-radius: 8px;
+        font-weight: 600;
+        cursor: pointer;
+      }
+
+      /* Feed Post Card */
+      .feed-post-header {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+      }
+      .feed-post-avatar {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+      }
+      .feed-post-info .name {
+        font-weight: 600;
+        font-size: 0.9rem;
+      }
+      .feed-post-info .date {
+        font-size: 0.8rem;
+        color: var(--text-secondary);
+      }
+      .feed-post-more {
+        margin-left: auto;
+        color: var(--text-secondary);
+        cursor: pointer;
+      }
+
+      .feed-post-body .text {
+        line-height: 1.6;
+        margin-bottom: 16px;
+      }
+      .feed-post-body .post-image {
+        width: 100%;
+        border-radius: 12px;
+      }

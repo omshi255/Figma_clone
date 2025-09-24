@@ -1,0 +1,136 @@
+.main-content
+{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 1rem;
+    margin-left: 220px;
+   
+}
+.min-content-heading
+{
+    display: flex;
+    gap: 10px;
+    font-size: 12px;
+  align-items: center;
+
+}
+
+.min-content-heading p {
+  color: #333;
+  margin: 0;
+  position: relative;
+}
+
+.min-content-heading p:last-child {
+  color: grey;
+}
+
+
+.min-content-heading p:first-child::after {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background-color: rgb(166, 166, 166);
+  border-radius: 50%;
+  margin-left: 10px;
+}
+.min-content-heading p:last-child::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background-color: rgb(166, 166, 166);
+  border-radius: 50%;
+  margin-right: 10px;
+}
+.min-content-heading p
+{
+  color: #333;
+}
+.min-content-heading p:last-child
+{
+    color: grey;
+}
+
+
+.profile-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  width: 1000px;
+  display: block;
+  margin: auto;
+}
+
+.cover {
+  height: 190px;
+  background: url('https://www.toptal.com/designers/subtlepatterns/patterns/wave.png'), #0e4a4a;
+  background-size: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-left: 20px;
+  margin-top: -90px;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: #fff;
+}
+
+.profile-info h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 13px;
+
+}
+
+.profile-nav {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid #eee;
+  gap: 20px;
+ 
+}
+
+.profile-nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 6px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.profile-nav a:hover {
+  background: #f0f0f0;
+}
+
+.profile-nav a.active {
+  color: #000;
+  font-weight: 600;
+  border-bottom: 2px solid #000;
+}
