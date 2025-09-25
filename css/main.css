@@ -1,0 +1,271 @@
+:root {
+  --background-color: #f9fafb;
+  --card-bg: #ffffff;
+  --border-color: #f1f3f5;
+  --text-primary: #212b36;
+  --text-secondary: #637381;
+  --accent-color: #00a76f;
+  --shadow-color-1: rgba(145, 158, 171, 0.2);
+  --shadow-color-2: rgba(145, 158, 171, 0.12);
+}
+
+.profile-body-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+  justify-content: center;
+  max-width: 1150px;
+  width: 100%;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+.left-column {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 260px;
+}
+
+.right-column {
+  flex: 2.5 1 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 300px;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 0 2px var(--shadow-color-1),
+              0 12px 24px -4px var(--shadow-color-2);
+}
+
+.follower-card {
+  display: flex;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+.follower-stat {
+  flex: 1;
+  padding: 8px;
+  min-width: 100px;
+}
+
+.follower-stat:first-child {
+  border-right: 1px solid var(--border-color);
+}
+
+.follower-stat .count {
+  font-size: clamp(1rem, 1.5vw, 1.5rem);
+  font-weight: 700;
+}
+
+.follower-stat .label {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+}
+
+.about-card .title {
+  font-weight: 700;
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.about-card .bio {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--text-primary);
+  margin-bottom: 24px;
+}
+
+.about-card .details-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 0;
+}
+
+.about-card .details-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.about-card .details-list i {
+  font-size: 1.1rem;
+  width: 20px;
+  text-align: center;
+  color: var(--text-secondary);
+}
+
+.create-post-card textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 1rem;
+  font-family: "Public Sans", sans-serif;
+  min-height: 60px;
+  margin-bottom: 16px;
+}
+
+.create-post-card textarea::placeholder {
+  color: var(--text-secondary);
+}
+
+.post-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.action-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+}
+
+.action-buttons button i {
+  font-size: 1.2rem;
+}
+
+.action-buttons .image-video-btn i {
+  color: #1877f2;
+}
+
+.action-buttons .streaming-btn i {
+  color: #ff4f4f;
+}
+
+.post-btn {
+  background-color: var(--text-primary);
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.feed-post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.feed-post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+}
+
+.feed-post-info .name {
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.feed-post-info .date {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.feed-post-more {
+  margin-left: auto;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+
+.feed-post-body .text {
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.feed-post-body .post-image {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.main-layout-section {
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+@media (max-width: 900px) {
+  .profile-body-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .left-column,
+  .right-column {
+    width: 100%;
+    flex: 1 1 100%;
+  }
+
+  .follower-card {
+    flex-direction: column;
+  }
+
+  .post-actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .action-buttons {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 500px) {
+  .card {
+    padding: 16px;
+  }
+
+  .about-card .bio,
+  .about-card .details-list li {
+    font-size: 0.85rem;
+  }
+
+  .follower-stat .count {
+    font-size: 1.1rem;
+  }
+
+  .feed-post-body .text {
+    font-size: 0.9rem;
+  }
+
+  .post-btn {
+    width: 100%;
+    text-align: center;
+  }
+}

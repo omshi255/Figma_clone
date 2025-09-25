@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Layout</title>
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/sidebar.css" />
+    <link rel="stylesheet" href="css/header.css" />
+    <link rel="stylesheet" href="css/main-content-box.css" />
+    <link rel="stylesheet" href="css/main.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+  
+
+    </style>
+  </head>
+  <body>
+    <div class="layout-container">
+      <!-- Side Navigation Bar -->
+      <aside class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <a href="#" class="sidebar-logo">
+            <img src="./assets/sidebarlogo.png" alt="" />
+          </a>
+        </div>
+        <nav class="nav-menu">
+          <div class="nav-section-title">Overview</div>
+
+          <div class="nav-item active open" data-menu-item>
+            <div class="nav-link">
+              <svg
+                class="nav-icon"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M17.982 18.725A7.488 7.488 0 0012 15.75a7.488 7.488 0 00-5.982 2.975m11.963 0a9 9 0 10-11.963 0m11.963 0A8.966 8.966 0 0112 21a8.966 8.966 0 01-5.982-2.275M15 9.75a3 3 0 11-6 0 3 3 0 016 0z"
+                />
+              </svg>
+              <span class="nav-text">User</span>
+              <svg
+                class="nav-arrow"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke-width="2"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M19.5 8.25l-7.5 7.5-7.5-7.5"
+                />
+              </svg>
+            </div>
+            <ul class="sub-menu">
+              <li>
+                <a href="./index.html" class="sub-menu-link active">Profile</a>
+              </li>
+              <li>
+                <a href="./cardsection/index.html" class="sub-menu-link"
+                  >Cards</a
+                >
+              </li>
+              <li><a href="#" class="sub-menu-link">List</a></li>
+              <li><a href="#" class="sub-menu-link">Create</a></li>
+              <li><a href="#" class="sub-menu-link">Edit</a></li>
+              <li><a href="#" class="sub-menu-link">Account</a></li>
+            </ul>
+          </div>
+        </nav>
+      </aside>
+
+      <!-- Sidebar Toggle Button -->
+      <button class="sidebar-toggle-button" id="sidebar-toggle">
+        <svg
+          fill="none"
+          viewBox="0 0 24 24"
+          stroke-width="2.5"
+          stroke="currentColor"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            d="M15.75 19.5L8.25 12l7.5-7.5"
+          />
+        </svg>
+      </button>
+
+      <!-- Main Full Page Content -->
+      <main class="main-page">
+        <div class="navbar">
+          <!-- Left -->
+          <div class="navbar-left">
+            <img
+              src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/icons/workspaces/logo-1.webp"
+              alt=" "
+              width="30px"
+              height="30px"
+            />
+            <p class="navbar-left-text">Team-1</p>
+            <button class="navbar-left-button">Free</button>
+          </div>
+
+          <!-- Right -->
+          <div class="navbar-right">
+            <div class="search-box" id="searchBox">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <input type="text" placeholder="Search..." />
+              <span>⌘K</span>
+            </div>
+
+            <img
+              src="https://flagcdn.com/w20/gb.png"
+              class="flag"
+              alt="UK Flag"
+            />
+
+            <div class="icon notification">
+              <i class="fa-solid fa-bell"></i>
+              <span class="badge-count">4</span>
+            </div>
+
+            <div class="icon"><i class="fa-solid fa-user"></i></div>
+            <div class="icon"><i class="fa-solid fa-gear gear"></i></div>
+
+            <img
+              src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/images/mock/avatar/avatar-25.webp"
+              class="avatar"
+              alt="User Avatar"
+            />
+          </div>
+        </div>
+
+        <section class="main-layout-section">
+          <div class="main-content">
+            <h3>Profile</h3>
+            <div class="min-content-heading">
+              <p>Dashboard</p>
+              <p>User</p>
+              <p>jaydon Frankie</p>
+            </div>
+          </div>
+          <div class="profile-card">
+            <!-- Cover -->
+            <div class="cover"></div>
+
+            <!-- Profile Info -->
+            <div class="profile-info">
+              <img
+                src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/images/mock/avatar/avatar-25.webp"
+                alt="Profile Picture"
+                class="profile-pic"
+              />
+              <div>
+                <h2>jaydon Frankie</h2>
+                <p>CTO</p>
+              </div>
+            </div>
+
+            <!-- Navigation Tabs -->
+            <nav class="profile-nav">
+              <a href="#" class="active"
+                ><i class="fa-solid fa-id-badge"></i> Profile</a
+              >
+              <a href="#"><i class="fa-solid fa-heart"></i> Followers</a>
+              <a href="#"><i class="fa-solid fa-user-friends"></i> Friends</a>
+              <a href="#"><i class="fa-solid fa-images"></i> Gallery</a>
+            </nav>
+          </div>
+        </section>
+        <!-- this is new code -->
+     <div class="outer-space">
+         <section class="body-section">
+          <div class="profile-body-container">
+            <div class="left-column">
+              <div class="card follower-card">
+                <div class="follower-stat">
+                  <p class="count">1,947</p>
+                  <p class="label">Follower</p>
+                </div>
+                <div class="follower-stat">
+                  <p class="count">9,124</p>
+                  <p class="label">Following</p>
+                </div>
+              </div>
+
+              <div class="card about-card">
+                <h3 class="title">About</h3>
+                <p class="bio">
+                  Tart I love sugar plum I love oat cake. Sweet roll caramels I
+                  love jujubes. Topping cake wafer..
+                </p>
+                <ul class="details-list">
+                  <li>
+                    <i class="fa-solid fa-location-dot"></i> Live at
+                    <strong>United Kingdom</strong>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    ashlynn.ohara62@gmail.com
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-briefcase"></i> CTO at
+                    <strong>Gleichner, Mueller and Tromp</strong>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-graduation-cap"></i> Studied at
+                    <strong>Nikolaus - Leuschke</strong>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="right-column">
+              <div class="card create-post-card">
+                <textarea
+                  placeholder="Share what you are thinking here..."
+                ></textarea>
+                <div class="post-actions">
+                  <div class="action-buttons">
+                    <button class="image-video-btn">
+                      <i class="fa-solid fa-photo-film"></i> Image/Video
+                    </button>
+                    <button class="streaming-btn">
+                      <i class="fa-solid fa-video"></i> Streaming
+                    </button>
+                  </div>
+                  <button class="post-btn" id="postButton">Post</button>
+                </div>
+              </div>
+
+              <div class="card feed-post-card">
+                <div class="feed-post-header">
+                  <img
+                    src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/images/mock/avatar/avatar-25.webp"
+                    alt="Avatar"
+                    class="feed-post-avatar"
+                  />
+                  <div class="feed-post-info">
+                    <p class="name">Jaydon Frankie</p>
+                    <p class="date">24 Sep 2025</p>
+                  </div>
+                  <i class="fa-solid fa-ellipsis-vertical feed-post-more"></i>
+                </div>
+                <div class="feed-post-body">
+                  <p class="text">
+                    The sun slowly set over the horizon, painting the sky in
+                    vibrant hues of orange and pink.
+                  </p>
+                  <img
+                    src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format&fit=crop"
+                    alt="Post Image"
+                    class="post-image"
+                  />
+                </div>
+              </div>
+               <div class="card feed-post-card">
+                <div class="feed-post-header">
+                  <img
+                    src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/images/mock/avatar/avatar-25.webp"
+                    alt="Avatar"
+                    class="feed-post-avatar"
+                  />
+                  <div class="feed-post-info">
+                    <p class="name">Jaydon Frankie</p>
+                    <p class="date">24 Sep 2025</p>
+                  </div>
+                  <i class="fa-solid fa-ellipsis-vertical feed-post-more"></i>
+                </div>
+                <div class="feed-post-body">
+                  <p class="text">
+                    The sun slowly set over the horizon, painting the sky in
+                    vibrant hues of orange and pink.
+                  </p>
+                  <img
+                    src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format&fit=crop"
+                    alt="Post Image"
+                    class="post-image"
+                  />
+                </div>
+              </div>
+               <div class="card feed-post-card">
+                <div class="feed-post-header">
+                  <img
+                    src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/images/mock/avatar/avatar-25.webp"
+                    alt="Avatar"
+                    class="feed-post-avatar"
+                  />
+                  <div class="feed-post-info">
+                    <p class="name">Jaydon Frankie</p>
+                    <p class="date">24 Sep 2025</p>
+                  </div>
+                  <i class="fa-solid fa-ellipsis-vertical feed-post-more"></i>
+                </div>
+                <div class="feed-post-body">
+                  <p class="text">
+                    The sun slowly set over the horizon, painting the sky in
+                    vibrant hues of orange and pink.
+                  </p>
+                  <img
+                    src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format&fit=crop"
+                    alt="Post Image"
+                    class="post-image"
+                  />
+                </div>
+              </div>
+               <div class="card feed-post-card">
+                <div class="feed-post-header">
+                  <img
+                    src="https://pub-c5e31b5cdafb419fb247a8ac2e78df7a.r2.dev/public/assets/images/mock/avatar/avatar-25.webp"
+                    alt="Avatar"
+                    class="feed-post-avatar"
+                  />
+                  <div class="feed-post-info">
+                    <p class="name">Jaydon Frankie</p>
+                    <p class="date">24 Sep 2025</p>
+                  </div>
+                  <i class="fa-solid fa-ellipsis-vertical feed-post-more"></i>
+                </div>
+                <div class="feed-post-body">
+                  <p class="text">
+                    The sun slowly set over the horizon, painting the sky in
+                    vibrant hues of orange and pink.
+                  </p>
+                  <img
+                    src="https://images.unsplash.com/photo-1519681393784-d120267933ba?q=80&w=2070&auto=format&fit=crop"
+                    alt="Post Image"
+                    class="post-image"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+     </div>
+      </main>
+    </div>
+
+    <script src="js/sidebar-toggle.js"></script>
+    <script src="js/menu-interactions.js"></script>
+    <script src="js/keyboard-shortcuts.js"></script>
+    <script>
+      // Simple JavaScript to show that the button is interactive
+      const postButton = document.getElementById("postButton");
+      if (postButton) {
+        postButton.addEventListener("click", () => {
+          alert(
+            "Post button clicked!"
+          );
+        });
+      }
+    </script>
+  </body>
+</html>

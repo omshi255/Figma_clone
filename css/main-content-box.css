@@ -1,0 +1,180 @@
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 1rem;
+  margin-left: 70px;
+}
+
+.min-content-heading {
+  display: flex;
+  gap: 10px;
+  font-size: 12px;
+  align-items: center;
+}
+
+.min-content-heading p {
+  color: #333;
+  margin: 0;
+  position: relative;
+}
+
+.min-content-heading p:last-child {
+  color: grey;
+}
+
+.min-content-heading p:first-child::after {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background-color: rgb(166, 166, 166);
+  border-radius: 50%;
+  margin-left: 10px;
+}
+
+.min-content-heading p:last-child::before {
+  content: '';
+  display: inline-block;
+  width: 4px;
+  height: 4px;
+  background-color: rgb(166, 166, 166);
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.profile-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 100%;
+  max-width: 1130px;
+  display: block;
+  margin: 20px auto;
+}
+
+.cover {
+  height: 190px;
+  background: url('https://www.toptal.com/designers/subtlepatterns/patterns/wave.png'), #0e4a4a;
+  background-size: cover;
+  border-radius: 16px 16px 0 0;
+}
+
+.profile-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding-left: 20px;
+  margin-top: -90px;
+  flex-wrap: wrap;
+}
+
+.profile-pic {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  background: #fff;
+  flex-shrink: 0;
+}
+
+.profile-info h2 {
+  margin: 0;
+  font-size: 18px;
+  color: #fff;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.profile-info p {
+  margin-bottom: 20px;
+  color: #666;
+  font-size: 13px;
+}
+
+.profile-nav {
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid #eee;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding: 10px 20px;
+}
+
+.profile-nav a {
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 6px;
+  border-radius: 6px;
+  transition: 0.3s;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+
+.profile-nav a:hover {
+  background: #f0f0f0;
+}
+
+.profile-nav a.active {
+  color: #000;
+  font-weight: 600;
+  border-bottom: 2px solid #000;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 0 16px;
+  }
+
+  .profile-info {
+    padding-left: 16px;
+    margin-top: -60px;
+  }
+
+  .profile-pic {
+    width: 80px;
+    height: 80px;
+  }
+
+  .profile-info h2 {
+    font-size: 16px;
+  }
+
+  .profile-info p {
+    font-size: 12px;
+  }
+
+  .profile-nav {
+    justify-content: flex-start;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cover {
+    height: 140px;
+  }
+
+  .profile-pic {
+    width: 70px;
+    height: 70px;
+  }
+
+  .profile-info {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: -50px;
+    padding-left: 12px;
+  }
+
+  .profile-nav a {
+    font-size: 12px;
+    padding: 4px 6px;
+  }
+}
